@@ -1,4 +1,5 @@
 {
+  "license": "SEE LICENSE IN LICENSE",
   "name": "chatgpt-vsc",
   "displayName": "chatgpt-vsc",
   "description": "chatgpt integration to make developer life easier",
